@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+requests
+feedparser
+jdatetime
+sqlalchemy
+psycopg2-binary
+scikit-learn
+yfinance
